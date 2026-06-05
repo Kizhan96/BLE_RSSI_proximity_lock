@@ -1,0 +1,20 @@
+# Python
+*.pyc
+*.pyo
+__pycache__/
+*.egg*
+dist/
+build/
+.eggs/
+*.whl
+*.egg-info/
+
+# logs
+ble_error.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
