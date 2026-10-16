@@ -18,3 +18,7 @@ ble_error.log
 *.swp
 *.swo
 .DS_Store
+
+# runtime config (machine-specific)
+ble_config.json
+cal.csv
